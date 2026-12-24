@@ -304,7 +304,7 @@ if __name__ == "__main__":
 #### imgágenes repo
 # Generar mapping de ticker -> image_url para Power BI (ejemplo GitHub raw)
 repo_user = "midaslab23"
-repo_name = "conections"
+repo_name = "market-anomaly-detection"
 branch = "main"             # o la rama donde estés guardando out/
 out_folder = "out"
 
